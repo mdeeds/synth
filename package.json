@@ -1,0 +1,9 @@
+{
+  "name": "canvas-synth",
+  "version": "1.0.0",
+  "description": "Canvas Subtractive Synthesizer",
+  "type": "module",
+  "scripts": {
+    "build": "mkdir -p dist && cp index.html dist/ && cp main.js dist/ && cp styles.css dist/"
+  }
+}

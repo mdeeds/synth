@@ -1,0 +1,5 @@
+{
+  "name": "Canvas Subtractive Synth",
+  "description": "A pure JavaScript subtractive synthesizer using the Web Audio API, rendered entirely in a canvas element.",
+  "requestFramePermissions": []
+}
